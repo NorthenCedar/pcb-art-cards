@@ -14,7 +14,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **《明日方舟》多萝西 · Dorothy**（Fine 精细版） | 实物已到货实测 | [Front.png](Dorothy/Front.png) · [SVG](Dorothy/Front.svg) | [Back.png](Dorothy/Back.png) · [SVG](Dorothy/Back.svg) | [Dorothy-01-Fine.epro2](Dorothy/Dorothy-01-Fine.epro2) | [Dorothy-01-Fine-Gerber.zip](Dorothy/Dorothy-01-Fine-Gerber.zip) |
 | **《龙与虎》逢坂大河 · Taiga**（Clean 清简版） | 可直接打样 | [Front.png](Taiga/Front.png) · [SVG](Taiga/Front.svg) | [Back.png](Taiga/Back.png) · [SVG](Taiga/Back.svg) | [Taiga-01-Clean.epro2](Taiga/Taiga-01-Clean.epro2) | [Taiga-01-Clean-Gerber.zip](Taiga/Taiga-01-Clean-Gerber.zip) |
-| **《紫罗兰永恒花园》薇尔莉特 · Violet**（捧信与白西装） | 平面设计稿（工程制作中） | [Front-v1.png](Violet/Front-v1.png) | [Back-v7.png](Violet/Back-v7.png) | 制作中 | 制作中 |
+| **《紫罗兰永恒花园》薇尔莉特 · Violet**（Fine 精细版 / Guard 保护版） | 可直接打样 | [Front.png](Violet/Front.png) · [SVG](Violet/Front.svg) | [Back.png](Violet/Back.png) · [SVG](Violet/Back.svg) | [Fine](Violet/Violet-01-Fine.epro2) · [Guard](Violet/Guard/Violet-01-Guard.epro2) | [Fine](Violet/Violet-01-Fine-Gerber.zip) · [Guard](Violet/Guard/Violet-01-Guard-Gerber.zip) |
 
 > 注：每份 `Gerber.zip` 均已包含完整正反面图层，**无需另行镜像背面**；`Preview.html` 可在浏览器本地打开查看双面与分层预览。
 
@@ -46,7 +46,9 @@
 | 表面处理 | **沉金（ENIG）** | 领嘉立创每周沉金券即可免费打样 |
 | 客编位置 | **建议选「不加客编」或「指定位置」** | 避免厂商编码印在正面图案上（注：多萝西背面左下角已留出小块区域，也可按需加免费/付费去客编） |
 
-> ⚠️ **工艺提醒**：多萝西精细版与大河清简版均包含较细线条，且多萝西部分丝印靠近开窗区域，下单前建议在嘉立创预览图里再核对一次生产稿；模拟图中的金色仅作示意，实际反光与色调以工厂沉金实物为准。
+> ⚠️ **工艺与配色提醒**：
+> - 三款均包含较细线条，多萝西精细版与薇尔莉特精细版部分丝印靠近开窗（薇尔莉特精细版丝印至开窗最短约 `0.03 mm`；若工厂生产稿裁切瞳孔或细线，可改用开窗间距 `≥ 0.155 mm` 的 `Guard` 开窗保护版）。下单前请在嘉立创预览图里核对生产稿；模拟图中的金色仅作示意，实际反光与色调以实物为准。
+> - **薇尔莉特瞳色小贴士**：本仓库默认提供白油黑字 + 局部沉金方案（眼睛以沉金点缀）；**如果想还原薇尔莉特标志性的蓝色眼睛，可以在源工程中自行改成彩色丝印工艺**。
 
 ---
 
@@ -68,8 +70,17 @@ pcb-art-cards/
 │   ├── Taiga-01-Clean.epro2          # 嘉立创 EDA 专业版源工程
 │   └── Taiga-01-Clean-Gerber.zip     # 制板 Gerber 压缩包
 └── Violet/
-    ├── Front-v1.png                  # 1536×1024 正面平面设计稿
-    └── Back-v7.png                   # 1536×1024 背面平面设计稿（DEAREST 版）
+    ├── Front.png / Back.png          # 3600×2400 精细版模拟沉金正反面效果图
+    ├── Front.svg / Back.svg          # 矢量预览图
+    ├── Front-v1.png / Back-v7.png    # 原始平面设计稿
+    ├── Preview.html / Compare.html   # 分层预览与原稿/两版制板对照页
+    ├── README.md                     # 精细版与开窗保护版参数细则
+    ├── Violet-01-Fine.epro2          # 精细版源工程（保留四眼沉金）
+    ├── Violet-01-Fine-Gerber.zip     # 精细版制板 Gerber 压缩包
+    └── Guard/                        # 开窗保护版（丝印与开窗间距 ≥ 0.155 mm）
+        ├── Preview.html
+        ├── Violet-01-Guard.epro2
+        └── Violet-01-Guard-Gerber.zip
 ```
 
 ---
